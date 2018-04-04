@@ -15,3 +15,7 @@ The main method in engine.Game shows an example for how to render your own shape
 - Call "addShape" on your game instance once for each shape you want rendered
 - Call "start()" on your game instance and it will open a window and render the scene
 
+## Tips and Tricks
+- To debug the game, you'll need to make the game window lose focus (so that you can use your mouse). Press the "alt" key and the "tab" key simultaneously to switch away from the game window.
+- You can move around in the game world by using the "w", "a", "s", and "d" keys.
+
