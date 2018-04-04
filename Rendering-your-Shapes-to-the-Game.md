@@ -10,3 +10,8 @@ The main method in engine.Game shows an example for how to render your own shape
 # What it should look like
 [Google drive image](https://drive.google.com/file/d/1Uu2GRDtLKgG9ldEnyoPAtTFuun87iIfK/view?usp=sharing)
 
+# Summary
+- Make an instance of engine.Game
+- Call "addShape" on your game instance once for each shape you want rendered
+- Call "start()" on your game instance and it will open a window and render the scene
+
